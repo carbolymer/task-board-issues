@@ -1,0 +1,42 @@
+# Task Board Logs
+
+## System Information
+
+- **Obsidian version**: 1.12.4
+- **Installer version**: 1.12.4
+- **Operating system**: #1 SMP PREEMPT_DYNAMIC Wed, 04 Mar 2026 18:09:01 +0000 6.18.16-1-lts
+- **Use [[Wikilinks]]**: true
+- **Base color scheme**: dark
+- **Community theme**: none
+- **Snippets enabled**: 0
+- **Plugins installed**: 1
+- **Plugins enabled**: 
+  - Task Board v1.9.7
+
+## Recent Bug Reports
+
+Timestamp : 2026-03-28T09:38:25
+ID : 145
+Message : 
+Context : undefined
+Version : 1.9.7
+
+#### Bug Content
+```log
+No need to worry if this is appearing on the fresh install.
+Error: ENOENT: no such file or directory, open '/tmp/task-board-issues/.obsidian/plugins/task-board/tasks.json'
+```
+
+-------------
+
+Timestamp : 2026-03-28T09:38:36
+ID : 131
+Message : 
+Context : TaskBoardViewContent.tsx/loading boards and tasks useEffect
+Version : 1.9.7
+
+#### Bug Content
+```log
+No need to worry about this bug, if its appearing on the fresh install.
+Error: ENOENT: no such file or directory, open '/tmp/task-board-issues/.obsidian/plugins/task-board/tasks.json'
+```
